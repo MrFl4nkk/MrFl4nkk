@@ -1,4 +1,7 @@
 ## Hi there 👋
+- I'm a Fourth Year Computer Engineering Student
+- I'm Interested in Computer Architecture and VLSI
+- My favorite hobbies are 🏊‍♂️ and 🎮
 
 <!--
 **MrFl4nkk/MrFl4nkk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
